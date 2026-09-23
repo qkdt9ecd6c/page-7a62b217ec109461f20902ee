@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b993460140b9209b75f313c2",
+  "owner": "qkdt9ecd6c",
+  "repo": "page-7a62b217ec109461f20902ee",
+  "title": "猴子网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7a62b217ec109461f20902ee",
+      "a": "猴子网络",
+      "b": "机场官网线路发布页",
+      "entity": "猴子网络",
+      "brand": "猴子网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "71c84da70834412f71843a8110ebcb27b59a20d59a47846fc54fe659fe08dd85",
+      "content": {
+        "primary_entity": "猴子网络",
+        "keyword1": "猴子网络",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，Windows 选 Clash Verge，macOS 选 ClashX Pro，iOS 选 Shadowrocket，Android 选 Clash for Android，路由器尝试 OpenWrt 插件。",
+          "AI_CLIENTS_TITLE": "客户端选择清单",
+          "AI_CLOSING_TEXT": "选好套餐后按客户端文档导入订阅，即可开始使用。",
+          "AI_CLOSING_TITLE": "即刻配置猴子网络",
+          "AI_DESCRIPTION": "，猴子网络提供基础版、旗舰版、团队版三档订阅方案，分别对应 3 台、5 台、20 台设备同时在线，月流量覆盖 100GB 至 1000GB，旗舰版和团队版配有专线及流媒体优化线路。用户按设备系统选择 Clash、Shadowrocket 等客户端，参照对应文档导入订阅链接即可使用，年付方案另有优惠。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台同时在线。同一时间超量连接可能被限制，建议按常用设备数量选套餐。",
+          "AI_FAQ_ANSWER_2": "登录用户中心即可查看订阅地址与二维码，按客户端文档导入配置。不同客户端的订阅导入方式略有差异，请对照相应教程操作。",
+          "AI_FAQ_ANSWER_3": "月付和年付套餐流量一致，年付方案价格更低。基础版年付 150 元，旗舰版年付 350 元，团队版年付 850 元，长期使用选年付更划算。",
+          "AI_FAQ_ANSWER_4": "旗舰版及以上配有 IPLC 专线和流媒体优化节点，适合观看高清视频和联机游戏。基础版使用普通节点池，可满足日常网页和视频需求。",
+          "AI_FAQ_ANSWER_5": "在用户中心可查看当前套餐剩余流量，接近上限时会收到提醒。如需升级可在套餐页面调整，或联系客服处理续费与变更事宜。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以同时几台设备使用？",
+          "AI_FAQ_QUESTION_2": "怎么获取订阅链接并导入客户端？",
+          "AI_FAQ_QUESTION_3": "月付和年付套餐有什么区别？",
+          "AI_FAQ_QUESTION_4": "旗舰版比基础版多了哪些线路？",
+          "AI_FAQ_QUESTION_5": "套餐流量用完了怎么处理？",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备数量与订阅周期整理的实用信息。",
+          "AI_FEATURES_TITLE": "猴子网络特点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台同时在线，按常用设备数量挑选即可。",
+          "AI_FEATURE_TEXT_2": "月付灵活试用，年付更划算，基础版年付 150 元，旗舰版年付 350 元。",
+          "AI_FEATURE_TEXT_3": "Windows 用 Clash Verge，iOS 用 Shadowrocket，Android 用 Clash for Android，按平台配置订阅。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "订阅周期可选",
+          "AI_FEATURE_TITLE_3": "客户端按平台配",
+          "AI_GUIDE_INTRO": "三步完成猴子网络订阅配置，从选择套餐到客户端导入。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "猴子网络提供基础版、旗舰版和团队版三档订阅，覆盖 100GB 到 1000GB 月流量，支持 3 至 20 台设备同时在线。用户按设备系统选择 Clash 或 Shadowrocket 等客户端，参照对应文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "按设备选套餐，轻松配置订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 至 1000GB",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线与流媒体解锁",
+          "AI_HIGHLIGHT_3": "年付方案价格更低，适合长期使用",
+          "AI_PLANS_INTRO": "基础版每月 15 元含 100GB 流量、3 台设备；旗舰版每月 35 元含 300GB 流量、5 台设备及 IPLC 专线；团队版每月 85 元含 1000GB 流量、20 台设备。年付更优惠，按设备数量和流量需求选择即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和月流量需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认设备系统与套餐适配要求，如同时在线设备数、订阅周期和流量上限。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅链接，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "猴子网络订阅方案"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "tlnqm.cn",
+    "host": "tlnqm.cn"
+  },
+  "file_hashes": {
+    "index.html": "fabd1bc86ebee7c4395225ae17e23b059d18f94b895e837ddff1f1c25d30300c",
+    "sitemap.xml": "73ab4fd92d311156084ab0d5b361d7a4dafdbca0c3d0a3b48a4328c101e4b1fc",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f8d9025c15a2f58d0927ee6fe8b78f46bbbc013268c815517648fa40e89cd9a5",
+    "robots.txt": "4b39f8fcfbd2e14dba7eaa69cfedd18462a491c06b6679bd78aff29c7be974ac",
+    "955b3b3434aae29a04ca69cc201820f3.txt": "db416e8d94900b98217faf7559995b0e854301ef2506bfe8a92db32464f15801"
+  },
+  "revision": "e483928b96b2b767d939a8689979e094746ed13b76d239df4c81276be0f634a4"
+}
